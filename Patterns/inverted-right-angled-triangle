@@ -1,0 +1,12 @@
+const prompt = require("prompt-sync")();
+function printInvertedRightAngleTriangle(n){
+    for(let i=n ; i>= 1; i--){
+        let pattern="";
+        for(let j=1 ; j<=i;j++){
+            pattern=pattern +"* ";
+        }
+        console.log(pattern);
+    }
+}
+let n = Number(prompt("Enter a number: "));
+printInvertedRightAngleTriangle(n);

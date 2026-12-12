@@ -1,0 +1,16 @@
+const prompt = require("prompt-sync")();
+function printNpyramid(n){
+    for(let i=1 ; i<= n; i++){
+        let pattern="";
+        for(let j=1 ; j <= n-i ; j++){
+            pattern=pattern +" ";
+        }
+        for(let k=1 ; k <=2*i-1 ; k++){
+            pattern=pattern + i;
+        
+        }
+        console.log(pattern);
+}
+}
+let n = Number(prompt("Enter a number: "));
+printNpyramid(n);

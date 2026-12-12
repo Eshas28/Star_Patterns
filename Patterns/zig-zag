@@ -1,0 +1,23 @@
+
+const prompt = require("prompt-sync")();
+
+function printZigZag(n) {
+    for (let i = 1; i <= n; i++) {
+        let pattern = "";
+
+        for (let j = 1; j <= 2 * n + 5; j++) {
+            if ((i + j) % (2 * n - 2) == n ||
+                (j - i) % (2 * n - 2) == n - 2) {
+                pattern = pattern + "*";
+            }
+            else {
+                pattern = pattern + " ";
+            }
+        }
+
+        console.log(pattern);
+    }
+}
+
+let n = Number(prompt("Enter a number: "));
+printZigZag(n);

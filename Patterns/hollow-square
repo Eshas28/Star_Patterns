@@ -1,0 +1,22 @@
+
+const prompt = require("prompt-sync")();
+
+function printHollowSquare(n) {
+    for (let i = 1; i <= n; i++) {
+        let pattern = "";
+
+        for (let j = 1; j <= n; j++) {
+            if (i == 1 || i == n || j == 1 || j == n) {
+                pattern = pattern + "* ";
+            }
+            else {
+                pattern = pattern + "  ";
+            }
+        }
+
+        console.log(pattern);
+    }
+}
+
+let n = Number(prompt("Enter a number: "));
+printHollowSquare(n);
